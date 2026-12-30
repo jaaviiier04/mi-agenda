@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es" data-tema="oscuro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#1c1417">
+  <title>Mi agenda</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:@400;500;600;700&family=Literata:opsz,wght@7..72,400;7..72,500¬display=swap">
+  <link rel="stylesheet" href="estilo.css?v=1">
+</head>
+<body>
+
+  <!-- BARRA SUPERIOR -->
+  <header class="barra">
+    <button id="boton-menu" class="icono" type="button" aria-label="Mostrar u ocultar el menú">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+    <h1 id="titulo">Mi agenda</h1>
+    <div class="mover">
+      <button id="anterior" class="icono" type="button" aria-label="Anterior">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg>
+      </button>
+      <button id="hoy" class="texto" type="button">Hoy</button>
+      <button id="siguiente" class="icono" type="button" aria-label="Siguiente">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 6l6 6-6 6"/></svg>
+      </button>
+    </div>
+    <div class="vistas" role="group" aria-label="Elegir vista">
+      <button type="button" data-vista="mes">Mes</button>
+      <button type="button" data-vista="semana">Semana</button>
+      <button type="button" data-vista="dia">Día</button>
+    </div>
+    <button id="boton-tema" class="icono" type="button" aria-label="Cambiar entre modo claro y oscuro">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4 8 8 0 1 0 20 14.5z"/></svg>
+    </button>
+  </header>
+
+  <div class="cuerpo">
+
+    <!-- BARRA LATERAL -->
+    <aside id="lateral" class="lateral">
+      <button id="crear" class="crear" type="button">+ Crear</button>
+
+      <section aria-label="Mini calendario">
+        <div class="mini-cabecera">
+          <span id="mini-titulo"></span>span>
+          <button id="mini-anterior" class="icono" type="button" aria-label="Mes anterior">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg>
+          </button>
+        </div>
+        <div id="mini" class="mini"></div>
+      </section>
+
+      <section aria-label="Categorías">
+        <h2>Categorías</h2>
+        <div id="categorias" class="categorias"></div>
+      </section>
+    </aside>
+    <div id="fondo" class="fondo"></div>
+
+    <!-- CALENDARIO: lo dibuja app.js -->
+    <main id="calendario" class="calendario"></main>
+  </div>
+
+  <div id="mensaje" class="mensaje" role="status"></div>
+
+  <script src="app.js?v=1"></script>
+</body>
+</html>
