@@ -7,7 +7,7 @@
   <title>Mi agenda</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:@400;500;600;700&family=Literata:opsz,wght@7..72,400;7..72,500¬display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Literata:opsz,wght@7..72,400;7..72,500&display=swap">
   <link rel="stylesheet" href="estilo.css?v=1">
 </head>
 <body>
@@ -45,9 +45,12 @@
 
       <section aria-label="Mini calendario">
         <div class="mini-cabecera">
-          <span id="mini-titulo"></span>span>
+          <span id="mini-titulo"></span>
           <button id="mini-anterior" class="icono" type="button" aria-label="Mes anterior">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 6l-6 6 6 6"/></svg>
+          </button>
+          <button id="mini-siguiente" class="icono" type="button" aria-label="Mes siguiente">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 6l6 6-6 6"/></svg>
           </button>
         </div>
         <div id="mini" class="mini"></div>
